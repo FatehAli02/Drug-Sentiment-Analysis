@@ -3,6 +3,7 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+.vscode
 # C extensions
 *.so
 
@@ -221,3 +222,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/
