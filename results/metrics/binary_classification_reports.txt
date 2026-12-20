@@ -1,0 +1,135 @@
+========================================================================================
+Model: multinomial_nb | Features: 5000
+Confusion matrix (true rows, predicted columns; class order 0 Effective, 1 Ineffective):
+[[949   5]
+ [ 70  12]]
+TN=949, FP=5, FN=70, TP=12
+Classification report:
+                 precision    recall  f1-score   support
+
+  Effective (0)     0.9313    0.9948    0.9620       954
+Ineffective (1)     0.7059    0.1463    0.2424        82
+
+       accuracy                         0.9276      1036
+      macro avg     0.8186    0.5706    0.6022      1036
+   weighted avg     0.9135    0.9276    0.9050      1036
+
+
+========================================================================================
+Model: multinomial_nb | Features: 6000
+Confusion matrix (true rows, predicted columns; class order 0 Effective, 1 Ineffective):
+[[949   5]
+ [ 71  11]]
+TN=949, FP=5, FN=71, TP=11
+Classification report:
+                 precision    recall  f1-score   support
+
+  Effective (0)     0.9304    0.9948    0.9615       954
+Ineffective (1)     0.6875    0.1341    0.2245        82
+
+       accuracy                         0.9266      1036
+      macro avg     0.8089    0.5645    0.5930      1036
+   weighted avg     0.9112    0.9266    0.9032      1036
+
+
+========================================================================================
+Model: random_forest | Features: 5000
+Confusion matrix (true rows, predicted columns; class order 0 Effective, 1 Ineffective):
+[[947   7]
+ [ 58  24]]
+TN=947, FP=7, FN=58, TP=24
+Classification report:
+                 precision    recall  f1-score   support
+
+  Effective (0)     0.9423    0.9927    0.9668       954
+Ineffective (1)     0.7742    0.2927    0.4248        82
+
+       accuracy                         0.9373      1036
+      macro avg     0.8582    0.6427    0.6958      1036
+   weighted avg     0.9290    0.9373    0.9239      1036
+
+
+========================================================================================
+Model: random_forest | Features: 6000
+Confusion matrix (true rows, predicted columns; class order 0 Effective, 1 Ineffective):
+[[947   7]
+ [ 58  24]]
+TN=947, FP=7, FN=58, TP=24
+Classification report:
+                 precision    recall  f1-score   support
+
+  Effective (0)     0.9423    0.9927    0.9668       954
+Ineffective (1)     0.7742    0.2927    0.4248        82
+
+       accuracy                         0.9373      1036
+      macro avg     0.8582    0.6427    0.6958      1036
+   weighted avg     0.9290    0.9373    0.9239      1036
+
+
+========================================================================================
+Model: svc | Features: 5000
+Confusion matrix (true rows, predicted columns; class order 0 Effective, 1 Ineffective):
+[[949   5]
+ [ 62  20]]
+TN=949, FP=5, FN=62, TP=20
+Classification report:
+                 precision    recall  f1-score   support
+
+  Effective (0)     0.9387    0.9948    0.9659       954
+Ineffective (1)     0.8000    0.2439    0.3738        82
+
+       accuracy                         0.9353      1036
+      macro avg     0.8693    0.6193    0.6699      1036
+   weighted avg     0.9277    0.9353    0.9190      1036
+
+
+========================================================================================
+Model: svc | Features: 6000
+Confusion matrix (true rows, predicted columns; class order 0 Effective, 1 Ineffective):
+[[949   5]
+ [ 62  20]]
+TN=949, FP=5, FN=62, TP=20
+Classification report:
+                 precision    recall  f1-score   support
+
+  Effective (0)     0.9387    0.9948    0.9659       954
+Ineffective (1)     0.8000    0.2439    0.3738        82
+
+       accuracy                         0.9353      1036
+      macro avg     0.8693    0.6193    0.6699      1036
+   weighted avg     0.9277    0.9353    0.9190      1036
+
+
+========================================================================================
+Model: mlp | Features: 5000
+Confusion matrix (true rows, predicted columns; class order 0 Effective, 1 Ineffective):
+[[946   8]
+ [ 51  31]]
+TN=946, FP=8, FN=51, TP=31
+Classification report:
+                 precision    recall  f1-score   support
+
+  Effective (0)     0.9488    0.9916    0.9698       954
+Ineffective (1)     0.7949    0.3780    0.5124        82
+
+       accuracy                         0.9431      1036
+      macro avg     0.8719    0.6848    0.7411      1036
+   weighted avg     0.9367    0.9431    0.9336      1036
+
+
+========================================================================================
+Model: mlp | Features: 6000
+Confusion matrix (true rows, predicted columns; class order 0 Effective, 1 Ineffective):
+[[937  17]
+ [ 47  35]]
+TN=937, FP=17, FN=47, TP=35
+Classification report:
+                 precision    recall  f1-score   support
+
+  Effective (0)     0.9522    0.9822    0.9670       954
+Ineffective (1)     0.6731    0.4268    0.5224        82
+
+       accuracy                         0.9382      1036
+      macro avg     0.8127    0.7045    0.7447      1036
+   weighted avg     0.9301    0.9382    0.9318      1036
+
