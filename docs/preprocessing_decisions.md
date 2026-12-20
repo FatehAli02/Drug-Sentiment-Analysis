@@ -2,7 +2,7 @@
 
 ## Status and scope
 
-Phase 2 uses the approved `benefitsReview` baseline. The processed frames are in notebook memory; no transformed dataset is saved. The original TSVs are read only. This phase performs no vectorization, feature selection, or classifier training.
+Phase 2 uses the approved `benefitsReview` baseline. The approved function is implemented once in `src/text_preprocessing.py` and imported by the Phase 2 and Phase 3 notebooks. The processed frames are in notebook memory; no transformed dataset is saved. The original TSVs are read only. This phase performs no vectorization, feature selection, or classifier training.
 
 ## Approved decisions
 
@@ -36,7 +36,7 @@ The paper broadly describes tokenization, lemmatization, lowercasing, and punctu
 
 ## Regression checks
 
-`notebooks/02_preprocessing.ipynb` asserts 14 expected mappings covering irregular verbs (`was`, `went`, `did`), plural nouns (`children`, `reviews`, `studies`), comparative adjectives (`bigger`, `better`), `other`, and ambiguous/singular `cons`, `pros`, `series`, `news`, and `gas`. The checks passed. They catch clear suffix over-stripping but do not establish linguistic completeness.
+`notebooks/02_preprocessing.ipynb` imports the shared `src/text_preprocessing.py` implementation and asserts 14 expected mappings covering irregular verbs (`was`, `went`, `did`), plural nouns (`children`, `reviews`, `studies`), comparative adjectives (`bigger`, `better`), `other`, and ambiguous/singular `cons`, `pros`, `series`, `news`, and `gas`. The checks passed. They catch clear suffix over-stripping but do not establish linguistic completeness.
 
 ## Executed results
 
@@ -51,3 +51,4 @@ The notebook’s 11 code cells were executed using Anaconda Python 3.14.6 and NL
 All integrity assertions passed: split counts and row order, unchanged effectiveness labels, unchanged original review text, no missing processed strings, and string type for all processed reviews. The 23 source NaNs remain in raw columns and become empty strings in processed text; 25 rows have zero processed tokens (those 23 plus two nonmissing reviews that contain no tokens after punctuation handling). A preservation probe passed for `can't`, `10mg`, a URL, and a symbol.
 
 No vectorizer, selector, or classifier was fitted. Raw dataset files were not modified.
+
