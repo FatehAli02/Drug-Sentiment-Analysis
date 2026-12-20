@@ -1,0 +1,21 @@
+model_name,feature_count,paper_table_v_accuracy_pct,our_accuracy_pct,weighted_f1,ineffective_f1,ineffective_recall,difference_percentage_points,comparison_status
+Random Forest,5000,94.21,93.72586872586872,0.9239169433913909,0.4247787610619469,0.2926829268292683,-0.484131274131272,matching feature configuration
+MLP,5000,88.71,94.3050193050193,0.9335585987652526,0.512396694214876,0.3780487804878049,5.595019305019306,matching feature configuration
+SVC,5000,88.8,93.53281853281852,0.9190405032168606,0.3738317757009345,0.2439024390243902,4.732818532818527,matching feature configuration
+Naive Bayes,5000,88.71,92.76061776061776,0.9050330271820388,0.2424242424242424,0.1463414634146341,4.050617760617769,matching feature configuration
+Random Forest,6000,94.02,93.72586872586872,0.9239169433913909,0.4247787610619469,0.2926829268292683,-0.29413127413127427,matching feature configuration
+MLP,6000,87.55,93.82239382239382,0.931786850321114,0.5223880597014925,0.4268292682926829,6.272393822393823,matching feature configuration
+SVC,6000,88.9,93.53281853281852,0.9190405032168606,0.3738317757009345,0.2439024390243902,4.6328185328185185,matching feature configuration
+Naive Bayes,6000,88.42,92.66409266409268,0.903164749017984,0.2244897959183673,0.1341463414634146,4.244092664092676,matching feature configuration
+Random Forest,7000,93.92,,,,,,"not comparable: project vocabulary has 6,782 features"
+MLP,7000,84.75,,,,,,"not comparable: project vocabulary has 6,782 features"
+SVC,7000,88.51,,,,,,"not comparable: project vocabulary has 6,782 features"
+Naive Bayes,7000,88.71,,,,,,"not comparable: project vocabulary has 6,782 features"
+Random Forest,8000,94.02,,,,,,"not comparable: project vocabulary has 6,782 features"
+MLP,8000,84.75,,,,,,"not comparable: project vocabulary has 6,782 features"
+SVC,8000,88.51,,,,,,"not comparable: project vocabulary has 6,782 features"
+Naive Bayes,8000,88.42,,,,,,"not comparable: project vocabulary has 6,782 features"
+Random Forest,9000,94.11,,,,,,"not comparable: project vocabulary has 6,782 features"
+MLP,9000,88.32,,,,,,"not comparable: project vocabulary has 6,782 features"
+SVC,9000,88.42,,,,,,"not comparable: project vocabulary has 6,782 features"
+Naive Bayes,9000,88.61,,,,,,"not comparable: project vocabulary has 6,782 features"
