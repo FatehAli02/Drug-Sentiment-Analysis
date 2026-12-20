@@ -1,0 +1,1037 @@
+test_row_index,actual_class_id,actual_label,predicted_class_id,predicted_label
+0,1,Considerably Effective,2,Moderately Effective
+1,0,Highly Effective,0,Highly Effective
+2,2,Moderately Effective,0,Highly Effective
+3,0,Highly Effective,0,Highly Effective
+4,0,Highly Effective,1,Considerably Effective
+5,3,Marginally Effective,1,Considerably Effective
+6,1,Considerably Effective,0,Highly Effective
+7,0,Highly Effective,1,Considerably Effective
+8,0,Highly Effective,0,Highly Effective
+9,3,Marginally Effective,4,Ineffective
+10,2,Moderately Effective,1,Considerably Effective
+11,0,Highly Effective,0,Highly Effective
+12,2,Moderately Effective,1,Considerably Effective
+13,0,Highly Effective,0,Highly Effective
+14,2,Moderately Effective,0,Highly Effective
+15,2,Moderately Effective,1,Considerably Effective
+16,2,Moderately Effective,0,Highly Effective
+17,1,Considerably Effective,1,Considerably Effective
+18,0,Highly Effective,0,Highly Effective
+19,0,Highly Effective,0,Highly Effective
+20,1,Considerably Effective,0,Highly Effective
+21,1,Considerably Effective,1,Considerably Effective
+22,1,Considerably Effective,1,Considerably Effective
+23,0,Highly Effective,0,Highly Effective
+24,2,Moderately Effective,0,Highly Effective
+25,0,Highly Effective,0,Highly Effective
+26,0,Highly Effective,1,Considerably Effective
+27,0,Highly Effective,1,Considerably Effective
+28,3,Marginally Effective,2,Moderately Effective
+29,2,Moderately Effective,0,Highly Effective
+30,1,Considerably Effective,0,Highly Effective
+31,3,Marginally Effective,1,Considerably Effective
+32,1,Considerably Effective,0,Highly Effective
+33,4,Ineffective,4,Ineffective
+34,1,Considerably Effective,0,Highly Effective
+35,1,Considerably Effective,1,Considerably Effective
+36,1,Considerably Effective,1,Considerably Effective
+37,1,Considerably Effective,0,Highly Effective
+38,1,Considerably Effective,0,Highly Effective
+39,0,Highly Effective,0,Highly Effective
+40,0,Highly Effective,0,Highly Effective
+41,0,Highly Effective,1,Considerably Effective
+42,1,Considerably Effective,2,Moderately Effective
+43,0,Highly Effective,0,Highly Effective
+44,0,Highly Effective,1,Considerably Effective
+45,4,Ineffective,4,Ineffective
+46,0,Highly Effective,0,Highly Effective
+47,0,Highly Effective,0,Highly Effective
+48,2,Moderately Effective,2,Moderately Effective
+49,0,Highly Effective,0,Highly Effective
+50,2,Moderately Effective,0,Highly Effective
+51,3,Marginally Effective,1,Considerably Effective
+52,0,Highly Effective,0,Highly Effective
+53,1,Considerably Effective,0,Highly Effective
+54,2,Moderately Effective,3,Marginally Effective
+55,2,Moderately Effective,0,Highly Effective
+56,0,Highly Effective,0,Highly Effective
+57,4,Ineffective,2,Moderately Effective
+58,0,Highly Effective,0,Highly Effective
+59,0,Highly Effective,1,Considerably Effective
+60,1,Considerably Effective,0,Highly Effective
+61,1,Considerably Effective,0,Highly Effective
+62,0,Highly Effective,0,Highly Effective
+63,3,Marginally Effective,0,Highly Effective
+64,1,Considerably Effective,1,Considerably Effective
+65,0,Highly Effective,0,Highly Effective
+66,0,Highly Effective,0,Highly Effective
+67,2,Moderately Effective,0,Highly Effective
+68,4,Ineffective,4,Ineffective
+69,4,Ineffective,4,Ineffective
+70,0,Highly Effective,0,Highly Effective
+71,1,Considerably Effective,0,Highly Effective
+72,0,Highly Effective,0,Highly Effective
+73,0,Highly Effective,0,Highly Effective
+74,3,Marginally Effective,4,Ineffective
+75,0,Highly Effective,1,Considerably Effective
+76,1,Considerably Effective,1,Considerably Effective
+77,2,Moderately Effective,0,Highly Effective
+78,0,Highly Effective,0,Highly Effective
+79,2,Moderately Effective,0,Highly Effective
+80,3,Marginally Effective,2,Moderately Effective
+81,1,Considerably Effective,0,Highly Effective
+82,1,Considerably Effective,1,Considerably Effective
+83,2,Moderately Effective,0,Highly Effective
+84,3,Marginally Effective,3,Marginally Effective
+85,1,Considerably Effective,0,Highly Effective
+86,1,Considerably Effective,0,Highly Effective
+87,0,Highly Effective,2,Moderately Effective
+88,1,Considerably Effective,0,Highly Effective
+89,1,Considerably Effective,2,Moderately Effective
+90,1,Considerably Effective,1,Considerably Effective
+91,0,Highly Effective,2,Moderately Effective
+92,0,Highly Effective,2,Moderately Effective
+93,2,Moderately Effective,2,Moderately Effective
+94,0,Highly Effective,0,Highly Effective
+95,0,Highly Effective,0,Highly Effective
+96,3,Marginally Effective,1,Considerably Effective
+97,0,Highly Effective,0,Highly Effective
+98,1,Considerably Effective,0,Highly Effective
+99,0,Highly Effective,0,Highly Effective
+100,1,Considerably Effective,2,Moderately Effective
+101,1,Considerably Effective,1,Considerably Effective
+102,0,Highly Effective,4,Ineffective
+103,0,Highly Effective,0,Highly Effective
+104,0,Highly Effective,1,Considerably Effective
+105,3,Marginally Effective,4,Ineffective
+106,0,Highly Effective,0,Highly Effective
+107,1,Considerably Effective,0,Highly Effective
+108,0,Highly Effective,0,Highly Effective
+109,2,Moderately Effective,0,Highly Effective
+110,2,Moderately Effective,0,Highly Effective
+111,0,Highly Effective,3,Marginally Effective
+112,0,Highly Effective,0,Highly Effective
+113,0,Highly Effective,0,Highly Effective
+114,1,Considerably Effective,0,Highly Effective
+115,0,Highly Effective,1,Considerably Effective
+116,2,Moderately Effective,3,Marginally Effective
+117,0,Highly Effective,4,Ineffective
+118,0,Highly Effective,1,Considerably Effective
+119,4,Ineffective,0,Highly Effective
+120,2,Moderately Effective,1,Considerably Effective
+121,0,Highly Effective,0,Highly Effective
+122,0,Highly Effective,1,Considerably Effective
+123,0,Highly Effective,0,Highly Effective
+124,4,Ineffective,4,Ineffective
+125,2,Moderately Effective,2,Moderately Effective
+126,1,Considerably Effective,1,Considerably Effective
+127,2,Moderately Effective,0,Highly Effective
+128,1,Considerably Effective,2,Moderately Effective
+129,0,Highly Effective,0,Highly Effective
+130,2,Moderately Effective,1,Considerably Effective
+131,2,Moderately Effective,2,Moderately Effective
+132,3,Marginally Effective,1,Considerably Effective
+133,1,Considerably Effective,0,Highly Effective
+134,0,Highly Effective,0,Highly Effective
+135,0,Highly Effective,1,Considerably Effective
+136,1,Considerably Effective,0,Highly Effective
+137,3,Marginally Effective,0,Highly Effective
+138,4,Ineffective,3,Marginally Effective
+139,4,Ineffective,4,Ineffective
+140,1,Considerably Effective,0,Highly Effective
+141,0,Highly Effective,0,Highly Effective
+142,0,Highly Effective,0,Highly Effective
+143,0,Highly Effective,2,Moderately Effective
+144,4,Ineffective,0,Highly Effective
+145,3,Marginally Effective,4,Ineffective
+146,0,Highly Effective,0,Highly Effective
+147,1,Considerably Effective,1,Considerably Effective
+148,0,Highly Effective,0,Highly Effective
+149,1,Considerably Effective,0,Highly Effective
+150,2,Moderately Effective,0,Highly Effective
+151,1,Considerably Effective,2,Moderately Effective
+152,0,Highly Effective,2,Moderately Effective
+153,0,Highly Effective,0,Highly Effective
+154,4,Ineffective,0,Highly Effective
+155,1,Considerably Effective,0,Highly Effective
+156,4,Ineffective,0,Highly Effective
+157,0,Highly Effective,2,Moderately Effective
+158,1,Considerably Effective,0,Highly Effective
+159,2,Moderately Effective,3,Marginally Effective
+160,1,Considerably Effective,1,Considerably Effective
+161,2,Moderately Effective,2,Moderately Effective
+162,2,Moderately Effective,3,Marginally Effective
+163,2,Moderately Effective,1,Considerably Effective
+164,1,Considerably Effective,1,Considerably Effective
+165,2,Moderately Effective,4,Ineffective
+166,1,Considerably Effective,2,Moderately Effective
+167,0,Highly Effective,0,Highly Effective
+168,4,Ineffective,0,Highly Effective
+169,1,Considerably Effective,0,Highly Effective
+170,0,Highly Effective,1,Considerably Effective
+171,0,Highly Effective,0,Highly Effective
+172,1,Considerably Effective,1,Considerably Effective
+173,2,Moderately Effective,2,Moderately Effective
+174,2,Moderately Effective,1,Considerably Effective
+175,1,Considerably Effective,1,Considerably Effective
+176,2,Moderately Effective,2,Moderately Effective
+177,0,Highly Effective,0,Highly Effective
+178,0,Highly Effective,1,Considerably Effective
+179,4,Ineffective,4,Ineffective
+180,0,Highly Effective,0,Highly Effective
+181,3,Marginally Effective,3,Marginally Effective
+182,1,Considerably Effective,1,Considerably Effective
+183,2,Moderately Effective,1,Considerably Effective
+184,0,Highly Effective,2,Moderately Effective
+185,1,Considerably Effective,0,Highly Effective
+186,1,Considerably Effective,2,Moderately Effective
+187,0,Highly Effective,1,Considerably Effective
+188,0,Highly Effective,0,Highly Effective
+189,0,Highly Effective,0,Highly Effective
+190,1,Considerably Effective,0,Highly Effective
+191,1,Considerably Effective,0,Highly Effective
+192,2,Moderately Effective,3,Marginally Effective
+193,1,Considerably Effective,0,Highly Effective
+194,0,Highly Effective,0,Highly Effective
+195,2,Moderately Effective,4,Ineffective
+196,3,Marginally Effective,0,Highly Effective
+197,0,Highly Effective,1,Considerably Effective
+198,0,Highly Effective,4,Ineffective
+199,0,Highly Effective,2,Moderately Effective
+200,0,Highly Effective,2,Moderately Effective
+201,2,Moderately Effective,2,Moderately Effective
+202,1,Considerably Effective,0,Highly Effective
+203,1,Considerably Effective,1,Considerably Effective
+204,0,Highly Effective,1,Considerably Effective
+205,0,Highly Effective,1,Considerably Effective
+206,0,Highly Effective,0,Highly Effective
+207,0,Highly Effective,2,Moderately Effective
+208,2,Moderately Effective,1,Considerably Effective
+209,0,Highly Effective,1,Considerably Effective
+210,1,Considerably Effective,0,Highly Effective
+211,4,Ineffective,4,Ineffective
+212,4,Ineffective,4,Ineffective
+213,0,Highly Effective,0,Highly Effective
+214,1,Considerably Effective,1,Considerably Effective
+215,1,Considerably Effective,0,Highly Effective
+216,0,Highly Effective,0,Highly Effective
+217,0,Highly Effective,0,Highly Effective
+218,0,Highly Effective,4,Ineffective
+219,1,Considerably Effective,1,Considerably Effective
+220,1,Considerably Effective,0,Highly Effective
+221,0,Highly Effective,0,Highly Effective
+222,0,Highly Effective,1,Considerably Effective
+223,2,Moderately Effective,0,Highly Effective
+224,0,Highly Effective,0,Highly Effective
+225,0,Highly Effective,0,Highly Effective
+226,0,Highly Effective,0,Highly Effective
+227,1,Considerably Effective,0,Highly Effective
+228,0,Highly Effective,4,Ineffective
+229,2,Moderately Effective,0,Highly Effective
+230,0,Highly Effective,1,Considerably Effective
+231,0,Highly Effective,0,Highly Effective
+232,0,Highly Effective,0,Highly Effective
+233,0,Highly Effective,0,Highly Effective
+234,0,Highly Effective,0,Highly Effective
+235,0,Highly Effective,0,Highly Effective
+236,1,Considerably Effective,3,Marginally Effective
+237,1,Considerably Effective,0,Highly Effective
+238,2,Moderately Effective,1,Considerably Effective
+239,4,Ineffective,0,Highly Effective
+240,2,Moderately Effective,0,Highly Effective
+241,0,Highly Effective,2,Moderately Effective
+242,2,Moderately Effective,2,Moderately Effective
+243,1,Considerably Effective,3,Marginally Effective
+244,0,Highly Effective,1,Considerably Effective
+245,1,Considerably Effective,1,Considerably Effective
+246,0,Highly Effective,0,Highly Effective
+247,0,Highly Effective,0,Highly Effective
+248,4,Ineffective,1,Considerably Effective
+249,1,Considerably Effective,0,Highly Effective
+250,1,Considerably Effective,1,Considerably Effective
+251,0,Highly Effective,1,Considerably Effective
+252,1,Considerably Effective,1,Considerably Effective
+253,2,Moderately Effective,2,Moderately Effective
+254,0,Highly Effective,0,Highly Effective
+255,1,Considerably Effective,0,Highly Effective
+256,0,Highly Effective,2,Moderately Effective
+257,1,Considerably Effective,0,Highly Effective
+258,0,Highly Effective,0,Highly Effective
+259,0,Highly Effective,0,Highly Effective
+260,1,Considerably Effective,1,Considerably Effective
+261,0,Highly Effective,1,Considerably Effective
+262,3,Marginally Effective,4,Ineffective
+263,1,Considerably Effective,0,Highly Effective
+264,0,Highly Effective,0,Highly Effective
+265,2,Moderately Effective,0,Highly Effective
+266,1,Considerably Effective,0,Highly Effective
+267,2,Moderately Effective,0,Highly Effective
+268,2,Moderately Effective,2,Moderately Effective
+269,2,Moderately Effective,0,Highly Effective
+270,2,Moderately Effective,1,Considerably Effective
+271,1,Considerably Effective,0,Highly Effective
+272,1,Considerably Effective,1,Considerably Effective
+273,0,Highly Effective,4,Ineffective
+274,1,Considerably Effective,0,Highly Effective
+275,0,Highly Effective,0,Highly Effective
+276,1,Considerably Effective,2,Moderately Effective
+277,0,Highly Effective,0,Highly Effective
+278,0,Highly Effective,0,Highly Effective
+279,2,Moderately Effective,0,Highly Effective
+280,0,Highly Effective,0,Highly Effective
+281,1,Considerably Effective,1,Considerably Effective
+282,1,Considerably Effective,1,Considerably Effective
+283,0,Highly Effective,0,Highly Effective
+284,3,Marginally Effective,4,Ineffective
+285,2,Moderately Effective,1,Considerably Effective
+286,0,Highly Effective,1,Considerably Effective
+287,3,Marginally Effective,1,Considerably Effective
+288,1,Considerably Effective,0,Highly Effective
+289,1,Considerably Effective,0,Highly Effective
+290,0,Highly Effective,0,Highly Effective
+291,1,Considerably Effective,1,Considerably Effective
+292,1,Considerably Effective,1,Considerably Effective
+293,0,Highly Effective,0,Highly Effective
+294,0,Highly Effective,1,Considerably Effective
+295,0,Highly Effective,0,Highly Effective
+296,4,Ineffective,2,Moderately Effective
+297,1,Considerably Effective,1,Considerably Effective
+298,0,Highly Effective,0,Highly Effective
+299,2,Moderately Effective,0,Highly Effective
+300,3,Marginally Effective,1,Considerably Effective
+301,1,Considerably Effective,0,Highly Effective
+302,4,Ineffective,4,Ineffective
+303,2,Moderately Effective,0,Highly Effective
+304,2,Moderately Effective,1,Considerably Effective
+305,1,Considerably Effective,0,Highly Effective
+306,0,Highly Effective,0,Highly Effective
+307,0,Highly Effective,0,Highly Effective
+308,1,Considerably Effective,1,Considerably Effective
+309,2,Moderately Effective,1,Considerably Effective
+310,0,Highly Effective,1,Considerably Effective
+311,0,Highly Effective,0,Highly Effective
+312,4,Ineffective,2,Moderately Effective
+313,2,Moderately Effective,0,Highly Effective
+314,4,Ineffective,1,Considerably Effective
+315,0,Highly Effective,2,Moderately Effective
+316,0,Highly Effective,0,Highly Effective
+317,0,Highly Effective,1,Considerably Effective
+318,1,Considerably Effective,3,Marginally Effective
+319,0,Highly Effective,0,Highly Effective
+320,2,Moderately Effective,3,Marginally Effective
+321,1,Considerably Effective,0,Highly Effective
+322,2,Moderately Effective,1,Considerably Effective
+323,1,Considerably Effective,1,Considerably Effective
+324,1,Considerably Effective,1,Considerably Effective
+325,0,Highly Effective,0,Highly Effective
+326,1,Considerably Effective,1,Considerably Effective
+327,1,Considerably Effective,0,Highly Effective
+328,2,Moderately Effective,1,Considerably Effective
+329,1,Considerably Effective,2,Moderately Effective
+330,4,Ineffective,4,Ineffective
+331,4,Ineffective,4,Ineffective
+332,1,Considerably Effective,1,Considerably Effective
+333,1,Considerably Effective,1,Considerably Effective
+334,1,Considerably Effective,0,Highly Effective
+335,2,Moderately Effective,1,Considerably Effective
+336,4,Ineffective,1,Considerably Effective
+337,1,Considerably Effective,0,Highly Effective
+338,2,Moderately Effective,0,Highly Effective
+339,0,Highly Effective,1,Considerably Effective
+340,0,Highly Effective,0,Highly Effective
+341,1,Considerably Effective,0,Highly Effective
+342,1,Considerably Effective,0,Highly Effective
+343,1,Considerably Effective,2,Moderately Effective
+344,1,Considerably Effective,1,Considerably Effective
+345,2,Moderately Effective,1,Considerably Effective
+346,1,Considerably Effective,0,Highly Effective
+347,1,Considerably Effective,1,Considerably Effective
+348,0,Highly Effective,1,Considerably Effective
+349,0,Highly Effective,1,Considerably Effective
+350,2,Moderately Effective,1,Considerably Effective
+351,0,Highly Effective,0,Highly Effective
+352,1,Considerably Effective,0,Highly Effective
+353,0,Highly Effective,3,Marginally Effective
+354,0,Highly Effective,0,Highly Effective
+355,1,Considerably Effective,1,Considerably Effective
+356,2,Moderately Effective,1,Considerably Effective
+357,3,Marginally Effective,4,Ineffective
+358,0,Highly Effective,0,Highly Effective
+359,1,Considerably Effective,0,Highly Effective
+360,0,Highly Effective,1,Considerably Effective
+361,3,Marginally Effective,2,Moderately Effective
+362,3,Marginally Effective,0,Highly Effective
+363,4,Ineffective,4,Ineffective
+364,0,Highly Effective,0,Highly Effective
+365,0,Highly Effective,0,Highly Effective
+366,0,Highly Effective,1,Considerably Effective
+367,4,Ineffective,4,Ineffective
+368,1,Considerably Effective,1,Considerably Effective
+369,4,Ineffective,3,Marginally Effective
+370,1,Considerably Effective,2,Moderately Effective
+371,1,Considerably Effective,1,Considerably Effective
+372,0,Highly Effective,0,Highly Effective
+373,0,Highly Effective,1,Considerably Effective
+374,1,Considerably Effective,0,Highly Effective
+375,0,Highly Effective,0,Highly Effective
+376,0,Highly Effective,0,Highly Effective
+377,0,Highly Effective,0,Highly Effective
+378,0,Highly Effective,1,Considerably Effective
+379,0,Highly Effective,0,Highly Effective
+380,0,Highly Effective,1,Considerably Effective
+381,0,Highly Effective,0,Highly Effective
+382,1,Considerably Effective,0,Highly Effective
+383,0,Highly Effective,0,Highly Effective
+384,4,Ineffective,4,Ineffective
+385,4,Ineffective,3,Marginally Effective
+386,1,Considerably Effective,0,Highly Effective
+387,0,Highly Effective,4,Ineffective
+388,4,Ineffective,0,Highly Effective
+389,3,Marginally Effective,4,Ineffective
+390,0,Highly Effective,0,Highly Effective
+391,2,Moderately Effective,1,Considerably Effective
+392,0,Highly Effective,2,Moderately Effective
+393,0,Highly Effective,3,Marginally Effective
+394,1,Considerably Effective,0,Highly Effective
+395,1,Considerably Effective,0,Highly Effective
+396,3,Marginally Effective,3,Marginally Effective
+397,1,Considerably Effective,0,Highly Effective
+398,0,Highly Effective,0,Highly Effective
+399,0,Highly Effective,1,Considerably Effective
+400,0,Highly Effective,0,Highly Effective
+401,1,Considerably Effective,4,Ineffective
+402,3,Marginally Effective,3,Marginally Effective
+403,0,Highly Effective,0,Highly Effective
+404,0,Highly Effective,0,Highly Effective
+405,1,Considerably Effective,2,Moderately Effective
+406,0,Highly Effective,1,Considerably Effective
+407,0,Highly Effective,0,Highly Effective
+408,1,Considerably Effective,1,Considerably Effective
+409,1,Considerably Effective,1,Considerably Effective
+410,1,Considerably Effective,0,Highly Effective
+411,0,Highly Effective,2,Moderately Effective
+412,1,Considerably Effective,0,Highly Effective
+413,0,Highly Effective,1,Considerably Effective
+414,1,Considerably Effective,1,Considerably Effective
+415,4,Ineffective,1,Considerably Effective
+416,1,Considerably Effective,0,Highly Effective
+417,3,Marginally Effective,4,Ineffective
+418,1,Considerably Effective,1,Considerably Effective
+419,4,Ineffective,4,Ineffective
+420,0,Highly Effective,4,Ineffective
+421,4,Ineffective,1,Considerably Effective
+422,4,Ineffective,0,Highly Effective
+423,0,Highly Effective,0,Highly Effective
+424,1,Considerably Effective,1,Considerably Effective
+425,1,Considerably Effective,2,Moderately Effective
+426,2,Moderately Effective,0,Highly Effective
+427,1,Considerably Effective,0,Highly Effective
+428,0,Highly Effective,0,Highly Effective
+429,2,Moderately Effective,1,Considerably Effective
+430,1,Considerably Effective,0,Highly Effective
+431,2,Moderately Effective,2,Moderately Effective
+432,3,Marginally Effective,4,Ineffective
+433,0,Highly Effective,1,Considerably Effective
+434,0,Highly Effective,1,Considerably Effective
+435,4,Ineffective,1,Considerably Effective
+436,0,Highly Effective,1,Considerably Effective
+437,1,Considerably Effective,0,Highly Effective
+438,0,Highly Effective,0,Highly Effective
+439,1,Considerably Effective,2,Moderately Effective
+440,2,Moderately Effective,0,Highly Effective
+441,0,Highly Effective,4,Ineffective
+442,0,Highly Effective,0,Highly Effective
+443,3,Marginally Effective,1,Considerably Effective
+444,2,Moderately Effective,2,Moderately Effective
+445,1,Considerably Effective,0,Highly Effective
+446,4,Ineffective,0,Highly Effective
+447,0,Highly Effective,0,Highly Effective
+448,0,Highly Effective,1,Considerably Effective
+449,4,Ineffective,4,Ineffective
+450,1,Considerably Effective,1,Considerably Effective
+451,1,Considerably Effective,4,Ineffective
+452,4,Ineffective,4,Ineffective
+453,0,Highly Effective,0,Highly Effective
+454,0,Highly Effective,0,Highly Effective
+455,1,Considerably Effective,0,Highly Effective
+456,0,Highly Effective,0,Highly Effective
+457,0,Highly Effective,1,Considerably Effective
+458,0,Highly Effective,2,Moderately Effective
+459,0,Highly Effective,1,Considerably Effective
+460,0,Highly Effective,0,Highly Effective
+461,1,Considerably Effective,0,Highly Effective
+462,1,Considerably Effective,1,Considerably Effective
+463,3,Marginally Effective,1,Considerably Effective
+464,1,Considerably Effective,0,Highly Effective
+465,0,Highly Effective,0,Highly Effective
+466,4,Ineffective,4,Ineffective
+467,1,Considerably Effective,0,Highly Effective
+468,3,Marginally Effective,0,Highly Effective
+469,0,Highly Effective,0,Highly Effective
+470,3,Marginally Effective,0,Highly Effective
+471,3,Marginally Effective,3,Marginally Effective
+472,2,Moderately Effective,0,Highly Effective
+473,4,Ineffective,0,Highly Effective
+474,0,Highly Effective,1,Considerably Effective
+475,0,Highly Effective,1,Considerably Effective
+476,4,Ineffective,4,Ineffective
+477,0,Highly Effective,0,Highly Effective
+478,2,Moderately Effective,1,Considerably Effective
+479,1,Considerably Effective,1,Considerably Effective
+480,0,Highly Effective,0,Highly Effective
+481,2,Moderately Effective,0,Highly Effective
+482,1,Considerably Effective,0,Highly Effective
+483,1,Considerably Effective,2,Moderately Effective
+484,2,Moderately Effective,1,Considerably Effective
+485,1,Considerably Effective,0,Highly Effective
+486,3,Marginally Effective,3,Marginally Effective
+487,1,Considerably Effective,2,Moderately Effective
+488,3,Marginally Effective,0,Highly Effective
+489,1,Considerably Effective,0,Highly Effective
+490,2,Moderately Effective,1,Considerably Effective
+491,1,Considerably Effective,0,Highly Effective
+492,1,Considerably Effective,0,Highly Effective
+493,3,Marginally Effective,2,Moderately Effective
+494,3,Marginally Effective,1,Considerably Effective
+495,1,Considerably Effective,1,Considerably Effective
+496,1,Considerably Effective,0,Highly Effective
+497,0,Highly Effective,0,Highly Effective
+498,0,Highly Effective,1,Considerably Effective
+499,1,Considerably Effective,2,Moderately Effective
+500,1,Considerably Effective,1,Considerably Effective
+501,0,Highly Effective,0,Highly Effective
+502,3,Marginally Effective,0,Highly Effective
+503,2,Moderately Effective,0,Highly Effective
+504,0,Highly Effective,2,Moderately Effective
+505,2,Moderately Effective,0,Highly Effective
+506,1,Considerably Effective,1,Considerably Effective
+507,4,Ineffective,0,Highly Effective
+508,0,Highly Effective,3,Marginally Effective
+509,0,Highly Effective,0,Highly Effective
+510,0,Highly Effective,1,Considerably Effective
+511,0,Highly Effective,0,Highly Effective
+512,2,Moderately Effective,2,Moderately Effective
+513,1,Considerably Effective,0,Highly Effective
+514,2,Moderately Effective,1,Considerably Effective
+515,4,Ineffective,1,Considerably Effective
+516,0,Highly Effective,1,Considerably Effective
+517,2,Moderately Effective,4,Ineffective
+518,0,Highly Effective,0,Highly Effective
+519,0,Highly Effective,0,Highly Effective
+520,0,Highly Effective,4,Ineffective
+521,4,Ineffective,2,Moderately Effective
+522,1,Considerably Effective,1,Considerably Effective
+523,0,Highly Effective,0,Highly Effective
+524,2,Moderately Effective,0,Highly Effective
+525,4,Ineffective,3,Marginally Effective
+526,2,Moderately Effective,1,Considerably Effective
+527,3,Marginally Effective,4,Ineffective
+528,0,Highly Effective,0,Highly Effective
+529,0,Highly Effective,0,Highly Effective
+530,0,Highly Effective,1,Considerably Effective
+531,0,Highly Effective,1,Considerably Effective
+532,0,Highly Effective,3,Marginally Effective
+533,1,Considerably Effective,0,Highly Effective
+534,1,Considerably Effective,2,Moderately Effective
+535,0,Highly Effective,1,Considerably Effective
+536,1,Considerably Effective,1,Considerably Effective
+537,0,Highly Effective,0,Highly Effective
+538,1,Considerably Effective,0,Highly Effective
+539,0,Highly Effective,0,Highly Effective
+540,0,Highly Effective,4,Ineffective
+541,1,Considerably Effective,1,Considerably Effective
+542,0,Highly Effective,0,Highly Effective
+543,0,Highly Effective,1,Considerably Effective
+544,1,Considerably Effective,0,Highly Effective
+545,1,Considerably Effective,1,Considerably Effective
+546,0,Highly Effective,0,Highly Effective
+547,4,Ineffective,1,Considerably Effective
+548,0,Highly Effective,0,Highly Effective
+549,0,Highly Effective,0,Highly Effective
+550,0,Highly Effective,0,Highly Effective
+551,1,Considerably Effective,0,Highly Effective
+552,0,Highly Effective,0,Highly Effective
+553,0,Highly Effective,1,Considerably Effective
+554,0,Highly Effective,0,Highly Effective
+555,1,Considerably Effective,0,Highly Effective
+556,1,Considerably Effective,1,Considerably Effective
+557,0,Highly Effective,0,Highly Effective
+558,1,Considerably Effective,1,Considerably Effective
+559,0,Highly Effective,0,Highly Effective
+560,4,Ineffective,3,Marginally Effective
+561,0,Highly Effective,1,Considerably Effective
+562,0,Highly Effective,0,Highly Effective
+563,4,Ineffective,4,Ineffective
+564,2,Moderately Effective,0,Highly Effective
+565,0,Highly Effective,1,Considerably Effective
+566,0,Highly Effective,2,Moderately Effective
+567,0,Highly Effective,1,Considerably Effective
+568,0,Highly Effective,1,Considerably Effective
+569,2,Moderately Effective,1,Considerably Effective
+570,1,Considerably Effective,0,Highly Effective
+571,4,Ineffective,0,Highly Effective
+572,1,Considerably Effective,1,Considerably Effective
+573,4,Ineffective,4,Ineffective
+574,4,Ineffective,4,Ineffective
+575,1,Considerably Effective,1,Considerably Effective
+576,0,Highly Effective,0,Highly Effective
+577,1,Considerably Effective,1,Considerably Effective
+578,3,Marginally Effective,0,Highly Effective
+579,2,Moderately Effective,0,Highly Effective
+580,1,Considerably Effective,1,Considerably Effective
+581,2,Moderately Effective,1,Considerably Effective
+582,0,Highly Effective,0,Highly Effective
+583,0,Highly Effective,0,Highly Effective
+584,1,Considerably Effective,1,Considerably Effective
+585,0,Highly Effective,0,Highly Effective
+586,1,Considerably Effective,1,Considerably Effective
+587,1,Considerably Effective,2,Moderately Effective
+588,1,Considerably Effective,0,Highly Effective
+589,2,Moderately Effective,2,Moderately Effective
+590,0,Highly Effective,0,Highly Effective
+591,0,Highly Effective,0,Highly Effective
+592,1,Considerably Effective,0,Highly Effective
+593,0,Highly Effective,0,Highly Effective
+594,2,Moderately Effective,2,Moderately Effective
+595,0,Highly Effective,1,Considerably Effective
+596,3,Marginally Effective,1,Considerably Effective
+597,2,Moderately Effective,3,Marginally Effective
+598,1,Considerably Effective,1,Considerably Effective
+599,0,Highly Effective,0,Highly Effective
+600,3,Marginally Effective,2,Moderately Effective
+601,1,Considerably Effective,0,Highly Effective
+602,0,Highly Effective,0,Highly Effective
+603,0,Highly Effective,1,Considerably Effective
+604,3,Marginally Effective,2,Moderately Effective
+605,0,Highly Effective,0,Highly Effective
+606,4,Ineffective,1,Considerably Effective
+607,0,Highly Effective,0,Highly Effective
+608,0,Highly Effective,4,Ineffective
+609,0,Highly Effective,0,Highly Effective
+610,1,Considerably Effective,0,Highly Effective
+611,1,Considerably Effective,0,Highly Effective
+612,0,Highly Effective,1,Considerably Effective
+613,0,Highly Effective,0,Highly Effective
+614,3,Marginally Effective,2,Moderately Effective
+615,1,Considerably Effective,0,Highly Effective
+616,1,Considerably Effective,0,Highly Effective
+617,4,Ineffective,4,Ineffective
+618,0,Highly Effective,0,Highly Effective
+619,1,Considerably Effective,1,Considerably Effective
+620,1,Considerably Effective,0,Highly Effective
+621,0,Highly Effective,0,Highly Effective
+622,0,Highly Effective,0,Highly Effective
+623,0,Highly Effective,0,Highly Effective
+624,2,Moderately Effective,0,Highly Effective
+625,0,Highly Effective,1,Considerably Effective
+626,0,Highly Effective,1,Considerably Effective
+627,1,Considerably Effective,1,Considerably Effective
+628,3,Marginally Effective,1,Considerably Effective
+629,0,Highly Effective,1,Considerably Effective
+630,4,Ineffective,4,Ineffective
+631,4,Ineffective,4,Ineffective
+632,1,Considerably Effective,3,Marginally Effective
+633,1,Considerably Effective,0,Highly Effective
+634,0,Highly Effective,1,Considerably Effective
+635,0,Highly Effective,0,Highly Effective
+636,4,Ineffective,4,Ineffective
+637,2,Moderately Effective,2,Moderately Effective
+638,3,Marginally Effective,4,Ineffective
+639,0,Highly Effective,1,Considerably Effective
+640,0,Highly Effective,1,Considerably Effective
+641,3,Marginally Effective,0,Highly Effective
+642,0,Highly Effective,1,Considerably Effective
+643,2,Moderately Effective,2,Moderately Effective
+644,0,Highly Effective,0,Highly Effective
+645,1,Considerably Effective,0,Highly Effective
+646,2,Moderately Effective,0,Highly Effective
+647,0,Highly Effective,0,Highly Effective
+648,0,Highly Effective,0,Highly Effective
+649,2,Moderately Effective,0,Highly Effective
+650,4,Ineffective,0,Highly Effective
+651,1,Considerably Effective,0,Highly Effective
+652,4,Ineffective,4,Ineffective
+653,2,Moderately Effective,2,Moderately Effective
+654,1,Considerably Effective,4,Ineffective
+655,3,Marginally Effective,3,Marginally Effective
+656,0,Highly Effective,1,Considerably Effective
+657,2,Moderately Effective,1,Considerably Effective
+658,0,Highly Effective,0,Highly Effective
+659,0,Highly Effective,1,Considerably Effective
+660,1,Considerably Effective,0,Highly Effective
+661,1,Considerably Effective,0,Highly Effective
+662,1,Considerably Effective,1,Considerably Effective
+663,4,Ineffective,4,Ineffective
+664,0,Highly Effective,0,Highly Effective
+665,1,Considerably Effective,2,Moderately Effective
+666,0,Highly Effective,1,Considerably Effective
+667,0,Highly Effective,1,Considerably Effective
+668,0,Highly Effective,2,Moderately Effective
+669,0,Highly Effective,0,Highly Effective
+670,1,Considerably Effective,3,Marginally Effective
+671,0,Highly Effective,1,Considerably Effective
+672,0,Highly Effective,0,Highly Effective
+673,2,Moderately Effective,1,Considerably Effective
+674,0,Highly Effective,0,Highly Effective
+675,1,Considerably Effective,0,Highly Effective
+676,1,Considerably Effective,2,Moderately Effective
+677,4,Ineffective,4,Ineffective
+678,0,Highly Effective,0,Highly Effective
+679,0,Highly Effective,0,Highly Effective
+680,1,Considerably Effective,0,Highly Effective
+681,2,Moderately Effective,4,Ineffective
+682,0,Highly Effective,0,Highly Effective
+683,2,Moderately Effective,0,Highly Effective
+684,3,Marginally Effective,2,Moderately Effective
+685,0,Highly Effective,0,Highly Effective
+686,0,Highly Effective,0,Highly Effective
+687,1,Considerably Effective,3,Marginally Effective
+688,0,Highly Effective,1,Considerably Effective
+689,0,Highly Effective,0,Highly Effective
+690,3,Marginally Effective,0,Highly Effective
+691,0,Highly Effective,1,Considerably Effective
+692,2,Moderately Effective,1,Considerably Effective
+693,1,Considerably Effective,0,Highly Effective
+694,2,Moderately Effective,2,Moderately Effective
+695,1,Considerably Effective,1,Considerably Effective
+696,3,Marginally Effective,1,Considerably Effective
+697,1,Considerably Effective,4,Ineffective
+698,0,Highly Effective,1,Considerably Effective
+699,3,Marginally Effective,0,Highly Effective
+700,0,Highly Effective,0,Highly Effective
+701,0,Highly Effective,0,Highly Effective
+702,0,Highly Effective,0,Highly Effective
+703,1,Considerably Effective,1,Considerably Effective
+704,0,Highly Effective,0,Highly Effective
+705,0,Highly Effective,0,Highly Effective
+706,2,Moderately Effective,0,Highly Effective
+707,0,Highly Effective,0,Highly Effective
+708,2,Moderately Effective,2,Moderately Effective
+709,0,Highly Effective,1,Considerably Effective
+710,1,Considerably Effective,0,Highly Effective
+711,0,Highly Effective,0,Highly Effective
+712,2,Moderately Effective,2,Moderately Effective
+713,1,Considerably Effective,2,Moderately Effective
+714,1,Considerably Effective,0,Highly Effective
+715,4,Ineffective,4,Ineffective
+716,2,Moderately Effective,1,Considerably Effective
+717,1,Considerably Effective,2,Moderately Effective
+718,2,Moderately Effective,1,Considerably Effective
+719,1,Considerably Effective,0,Highly Effective
+720,2,Moderately Effective,1,Considerably Effective
+721,2,Moderately Effective,0,Highly Effective
+722,1,Considerably Effective,0,Highly Effective
+723,1,Considerably Effective,0,Highly Effective
+724,3,Marginally Effective,1,Considerably Effective
+725,1,Considerably Effective,1,Considerably Effective
+726,1,Considerably Effective,0,Highly Effective
+727,1,Considerably Effective,0,Highly Effective
+728,2,Moderately Effective,1,Considerably Effective
+729,0,Highly Effective,0,Highly Effective
+730,1,Considerably Effective,0,Highly Effective
+731,0,Highly Effective,0,Highly Effective
+732,2,Moderately Effective,2,Moderately Effective
+733,0,Highly Effective,1,Considerably Effective
+734,3,Marginally Effective,2,Moderately Effective
+735,2,Moderately Effective,4,Ineffective
+736,0,Highly Effective,1,Considerably Effective
+737,4,Ineffective,0,Highly Effective
+738,0,Highly Effective,0,Highly Effective
+739,1,Considerably Effective,1,Considerably Effective
+740,0,Highly Effective,1,Considerably Effective
+741,0,Highly Effective,2,Moderately Effective
+742,1,Considerably Effective,2,Moderately Effective
+743,2,Moderately Effective,1,Considerably Effective
+744,2,Moderately Effective,2,Moderately Effective
+745,0,Highly Effective,1,Considerably Effective
+746,3,Marginally Effective,1,Considerably Effective
+747,1,Considerably Effective,1,Considerably Effective
+748,2,Moderately Effective,1,Considerably Effective
+749,3,Marginally Effective,3,Marginally Effective
+750,1,Considerably Effective,2,Moderately Effective
+751,0,Highly Effective,1,Considerably Effective
+752,1,Considerably Effective,0,Highly Effective
+753,4,Ineffective,4,Ineffective
+754,2,Moderately Effective,1,Considerably Effective
+755,2,Moderately Effective,1,Considerably Effective
+756,1,Considerably Effective,0,Highly Effective
+757,1,Considerably Effective,1,Considerably Effective
+758,0,Highly Effective,2,Moderately Effective
+759,3,Marginally Effective,4,Ineffective
+760,1,Considerably Effective,1,Considerably Effective
+761,2,Moderately Effective,1,Considerably Effective
+762,0,Highly Effective,0,Highly Effective
+763,0,Highly Effective,2,Moderately Effective
+764,0,Highly Effective,1,Considerably Effective
+765,2,Moderately Effective,1,Considerably Effective
+766,2,Moderately Effective,2,Moderately Effective
+767,0,Highly Effective,0,Highly Effective
+768,2,Moderately Effective,0,Highly Effective
+769,0,Highly Effective,1,Considerably Effective
+770,3,Marginally Effective,0,Highly Effective
+771,0,Highly Effective,0,Highly Effective
+772,0,Highly Effective,1,Considerably Effective
+773,1,Considerably Effective,0,Highly Effective
+774,1,Considerably Effective,2,Moderately Effective
+775,2,Moderately Effective,2,Moderately Effective
+776,0,Highly Effective,0,Highly Effective
+777,1,Considerably Effective,1,Considerably Effective
+778,3,Marginally Effective,2,Moderately Effective
+779,1,Considerably Effective,1,Considerably Effective
+780,0,Highly Effective,0,Highly Effective
+781,4,Ineffective,4,Ineffective
+782,2,Moderately Effective,2,Moderately Effective
+783,0,Highly Effective,0,Highly Effective
+784,2,Moderately Effective,2,Moderately Effective
+785,1,Considerably Effective,0,Highly Effective
+786,1,Considerably Effective,2,Moderately Effective
+787,3,Marginally Effective,1,Considerably Effective
+788,1,Considerably Effective,2,Moderately Effective
+789,0,Highly Effective,2,Moderately Effective
+790,0,Highly Effective,0,Highly Effective
+791,1,Considerably Effective,0,Highly Effective
+792,3,Marginally Effective,1,Considerably Effective
+793,2,Moderately Effective,1,Considerably Effective
+794,2,Moderately Effective,0,Highly Effective
+795,1,Considerably Effective,1,Considerably Effective
+796,1,Considerably Effective,0,Highly Effective
+797,1,Considerably Effective,0,Highly Effective
+798,0,Highly Effective,1,Considerably Effective
+799,0,Highly Effective,0,Highly Effective
+800,1,Considerably Effective,1,Considerably Effective
+801,0,Highly Effective,0,Highly Effective
+802,1,Considerably Effective,0,Highly Effective
+803,0,Highly Effective,0,Highly Effective
+804,0,Highly Effective,0,Highly Effective
+805,1,Considerably Effective,1,Considerably Effective
+806,0,Highly Effective,0,Highly Effective
+807,0,Highly Effective,0,Highly Effective
+808,4,Ineffective,0,Highly Effective
+809,1,Considerably Effective,0,Highly Effective
+810,0,Highly Effective,0,Highly Effective
+811,1,Considerably Effective,1,Considerably Effective
+812,2,Moderately Effective,1,Considerably Effective
+813,0,Highly Effective,0,Highly Effective
+814,2,Moderately Effective,0,Highly Effective
+815,0,Highly Effective,0,Highly Effective
+816,1,Considerably Effective,3,Marginally Effective
+817,1,Considerably Effective,0,Highly Effective
+818,1,Considerably Effective,0,Highly Effective
+819,0,Highly Effective,0,Highly Effective
+820,0,Highly Effective,0,Highly Effective
+821,1,Considerably Effective,1,Considerably Effective
+822,2,Moderately Effective,0,Highly Effective
+823,4,Ineffective,2,Moderately Effective
+824,4,Ineffective,2,Moderately Effective
+825,0,Highly Effective,0,Highly Effective
+826,1,Considerably Effective,1,Considerably Effective
+827,0,Highly Effective,0,Highly Effective
+828,0,Highly Effective,0,Highly Effective
+829,4,Ineffective,4,Ineffective
+830,0,Highly Effective,4,Ineffective
+831,1,Considerably Effective,1,Considerably Effective
+832,0,Highly Effective,0,Highly Effective
+833,1,Considerably Effective,0,Highly Effective
+834,0,Highly Effective,0,Highly Effective
+835,4,Ineffective,4,Ineffective
+836,0,Highly Effective,0,Highly Effective
+837,0,Highly Effective,0,Highly Effective
+838,3,Marginally Effective,0,Highly Effective
+839,1,Considerably Effective,0,Highly Effective
+840,1,Considerably Effective,0,Highly Effective
+841,1,Considerably Effective,0,Highly Effective
+842,3,Marginally Effective,0,Highly Effective
+843,2,Moderately Effective,1,Considerably Effective
+844,2,Moderately Effective,1,Considerably Effective
+845,1,Considerably Effective,0,Highly Effective
+846,1,Considerably Effective,0,Highly Effective
+847,0,Highly Effective,2,Moderately Effective
+848,3,Marginally Effective,1,Considerably Effective
+849,1,Considerably Effective,0,Highly Effective
+850,4,Ineffective,1,Considerably Effective
+851,1,Considerably Effective,4,Ineffective
+852,1,Considerably Effective,4,Ineffective
+853,0,Highly Effective,3,Marginally Effective
+854,0,Highly Effective,2,Moderately Effective
+855,1,Considerably Effective,0,Highly Effective
+856,1,Considerably Effective,1,Considerably Effective
+857,0,Highly Effective,0,Highly Effective
+858,2,Moderately Effective,2,Moderately Effective
+859,0,Highly Effective,1,Considerably Effective
+860,0,Highly Effective,0,Highly Effective
+861,1,Considerably Effective,1,Considerably Effective
+862,4,Ineffective,0,Highly Effective
+863,0,Highly Effective,0,Highly Effective
+864,1,Considerably Effective,2,Moderately Effective
+865,0,Highly Effective,1,Considerably Effective
+866,1,Considerably Effective,0,Highly Effective
+867,1,Considerably Effective,3,Marginally Effective
+868,0,Highly Effective,0,Highly Effective
+869,0,Highly Effective,0,Highly Effective
+870,4,Ineffective,3,Marginally Effective
+871,0,Highly Effective,0,Highly Effective
+872,0,Highly Effective,0,Highly Effective
+873,0,Highly Effective,1,Considerably Effective
+874,0,Highly Effective,0,Highly Effective
+875,0,Highly Effective,0,Highly Effective
+876,2,Moderately Effective,1,Considerably Effective
+877,1,Considerably Effective,0,Highly Effective
+878,0,Highly Effective,0,Highly Effective
+879,0,Highly Effective,0,Highly Effective
+880,1,Considerably Effective,0,Highly Effective
+881,3,Marginally Effective,3,Marginally Effective
+882,2,Moderately Effective,2,Moderately Effective
+883,0,Highly Effective,1,Considerably Effective
+884,4,Ineffective,2,Moderately Effective
+885,2,Moderately Effective,1,Considerably Effective
+886,0,Highly Effective,1,Considerably Effective
+887,2,Moderately Effective,3,Marginally Effective
+888,3,Marginally Effective,0,Highly Effective
+889,4,Ineffective,0,Highly Effective
+890,0,Highly Effective,0,Highly Effective
+891,1,Considerably Effective,1,Considerably Effective
+892,0,Highly Effective,0,Highly Effective
+893,2,Moderately Effective,2,Moderately Effective
+894,0,Highly Effective,2,Moderately Effective
+895,1,Considerably Effective,1,Considerably Effective
+896,2,Moderately Effective,2,Moderately Effective
+897,1,Considerably Effective,1,Considerably Effective
+898,2,Moderately Effective,1,Considerably Effective
+899,2,Moderately Effective,0,Highly Effective
+900,2,Moderately Effective,3,Marginally Effective
+901,0,Highly Effective,2,Moderately Effective
+902,0,Highly Effective,0,Highly Effective
+903,0,Highly Effective,0,Highly Effective
+904,0,Highly Effective,0,Highly Effective
+905,1,Considerably Effective,3,Marginally Effective
+906,0,Highly Effective,1,Considerably Effective
+907,1,Considerably Effective,0,Highly Effective
+908,0,Highly Effective,3,Marginally Effective
+909,0,Highly Effective,0,Highly Effective
+910,0,Highly Effective,1,Considerably Effective
+911,0,Highly Effective,0,Highly Effective
+912,3,Marginally Effective,0,Highly Effective
+913,4,Ineffective,1,Considerably Effective
+914,0,Highly Effective,0,Highly Effective
+915,1,Considerably Effective,1,Considerably Effective
+916,3,Marginally Effective,3,Marginally Effective
+917,1,Considerably Effective,0,Highly Effective
+918,1,Considerably Effective,1,Considerably Effective
+919,1,Considerably Effective,0,Highly Effective
+920,3,Marginally Effective,2,Moderately Effective
+921,2,Moderately Effective,2,Moderately Effective
+922,0,Highly Effective,0,Highly Effective
+923,1,Considerably Effective,2,Moderately Effective
+924,1,Considerably Effective,0,Highly Effective
+925,1,Considerably Effective,1,Considerably Effective
+926,0,Highly Effective,0,Highly Effective
+927,4,Ineffective,4,Ineffective
+928,0,Highly Effective,0,Highly Effective
+929,0,Highly Effective,0,Highly Effective
+930,1,Considerably Effective,0,Highly Effective
+931,0,Highly Effective,0,Highly Effective
+932,0,Highly Effective,0,Highly Effective
+933,1,Considerably Effective,1,Considerably Effective
+934,0,Highly Effective,1,Considerably Effective
+935,3,Marginally Effective,1,Considerably Effective
+936,2,Moderately Effective,0,Highly Effective
+937,4,Ineffective,0,Highly Effective
+938,2,Moderately Effective,0,Highly Effective
+939,1,Considerably Effective,0,Highly Effective
+940,1,Considerably Effective,1,Considerably Effective
+941,0,Highly Effective,0,Highly Effective
+942,1,Considerably Effective,0,Highly Effective
+943,0,Highly Effective,0,Highly Effective
+944,0,Highly Effective,0,Highly Effective
+945,0,Highly Effective,0,Highly Effective
+946,0,Highly Effective,0,Highly Effective
+947,1,Considerably Effective,0,Highly Effective
+948,0,Highly Effective,0,Highly Effective
+949,1,Considerably Effective,1,Considerably Effective
+950,2,Moderately Effective,1,Considerably Effective
+951,1,Considerably Effective,3,Marginally Effective
+952,0,Highly Effective,0,Highly Effective
+953,0,Highly Effective,0,Highly Effective
+954,0,Highly Effective,1,Considerably Effective
+955,1,Considerably Effective,1,Considerably Effective
+956,2,Moderately Effective,2,Moderately Effective
+957,1,Considerably Effective,4,Ineffective
+958,0,Highly Effective,0,Highly Effective
+959,2,Moderately Effective,0,Highly Effective
+960,1,Considerably Effective,1,Considerably Effective
+961,1,Considerably Effective,0,Highly Effective
+962,1,Considerably Effective,1,Considerably Effective
+963,0,Highly Effective,0,Highly Effective
+964,2,Moderately Effective,3,Marginally Effective
+965,0,Highly Effective,0,Highly Effective
+966,2,Moderately Effective,0,Highly Effective
+967,0,Highly Effective,1,Considerably Effective
+968,1,Considerably Effective,0,Highly Effective
+969,2,Moderately Effective,2,Moderately Effective
+970,1,Considerably Effective,0,Highly Effective
+971,4,Ineffective,4,Ineffective
+972,1,Considerably Effective,1,Considerably Effective
+973,1,Considerably Effective,1,Considerably Effective
+974,2,Moderately Effective,0,Highly Effective
+975,0,Highly Effective,0,Highly Effective
+976,4,Ineffective,4,Ineffective
+977,0,Highly Effective,2,Moderately Effective
+978,0,Highly Effective,1,Considerably Effective
+979,1,Considerably Effective,0,Highly Effective
+980,0,Highly Effective,0,Highly Effective
+981,3,Marginally Effective,0,Highly Effective
+982,0,Highly Effective,0,Highly Effective
+983,1,Considerably Effective,0,Highly Effective
+984,2,Moderately Effective,0,Highly Effective
+985,4,Ineffective,4,Ineffective
+986,1,Considerably Effective,1,Considerably Effective
+987,0,Highly Effective,0,Highly Effective
+988,1,Considerably Effective,0,Highly Effective
+989,3,Marginally Effective,4,Ineffective
+990,0,Highly Effective,1,Considerably Effective
+991,0,Highly Effective,0,Highly Effective
+992,1,Considerably Effective,1,Considerably Effective
+993,0,Highly Effective,0,Highly Effective
+994,0,Highly Effective,1,Considerably Effective
+995,1,Considerably Effective,3,Marginally Effective
+996,1,Considerably Effective,2,Moderately Effective
+997,0,Highly Effective,0,Highly Effective
+998,1,Considerably Effective,1,Considerably Effective
+999,1,Considerably Effective,0,Highly Effective
+1000,2,Moderately Effective,2,Moderately Effective
+1001,0,Highly Effective,0,Highly Effective
+1002,0,Highly Effective,0,Highly Effective
+1003,1,Considerably Effective,1,Considerably Effective
+1004,3,Marginally Effective,2,Moderately Effective
+1005,4,Ineffective,4,Ineffective
+1006,3,Marginally Effective,0,Highly Effective
+1007,2,Moderately Effective,1,Considerably Effective
+1008,1,Considerably Effective,2,Moderately Effective
+1009,1,Considerably Effective,0,Highly Effective
+1010,0,Highly Effective,1,Considerably Effective
+1011,1,Considerably Effective,0,Highly Effective
+1012,1,Considerably Effective,1,Considerably Effective
+1013,1,Considerably Effective,0,Highly Effective
+1014,0,Highly Effective,0,Highly Effective
+1015,0,Highly Effective,0,Highly Effective
+1016,0,Highly Effective,1,Considerably Effective
+1017,1,Considerably Effective,0,Highly Effective
+1018,1,Considerably Effective,1,Considerably Effective
+1019,0,Highly Effective,0,Highly Effective
+1020,3,Marginally Effective,1,Considerably Effective
+1021,2,Moderately Effective,0,Highly Effective
+1022,2,Moderately Effective,2,Moderately Effective
+1023,2,Moderately Effective,0,Highly Effective
+1024,0,Highly Effective,1,Considerably Effective
+1025,0,Highly Effective,0,Highly Effective
+1026,0,Highly Effective,0,Highly Effective
+1027,0,Highly Effective,0,Highly Effective
+1028,0,Highly Effective,2,Moderately Effective
+1029,3,Marginally Effective,0,Highly Effective
+1030,0,Highly Effective,0,Highly Effective
+1031,1,Considerably Effective,0,Highly Effective
+1032,0,Highly Effective,1,Considerably Effective
+1033,1,Considerably Effective,0,Highly Effective
+1034,0,Highly Effective,0,Highly Effective
+1035,1,Considerably Effective,0,Highly Effective

@@ -1,0 +1,11 @@
+feature_count,class_id,class_name,support,auc_ovr
+5000,0,Highly Effective,411,0.6765294403892944
+5000,1,Considerably Effective,310,0.5355038656358304
+5000,2,Moderately Effective,157,0.6152003941943291
+5000,3,Marginally Effective,76,0.6791598135964912
+5000,4,Ineffective,82,0.8335122973871248
+6000,0,Highly Effective,411,0.6793712895377129
+6000,1,Considerably Effective,310,0.5406847063005421
+6000,2,Moderately Effective,157,0.612396107331
+6000,3,Marginally Effective,76,0.679077576754386
+6000,4,Ineffective,82,0.8338318760546096
